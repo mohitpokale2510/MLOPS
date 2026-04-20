@@ -1,0 +1,15 @@
+fastapi
+uvicorn[standard]
+pydantic
+python-multipart
+numpy
+pandas
+scikit-learn
+joblib
+onnxruntime
+skl2onnx
+evidently
+shap
+streamlit
+plotly
+requests

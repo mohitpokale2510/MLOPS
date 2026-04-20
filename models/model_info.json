@@ -1,0 +1,19 @@
+{
+  "model_name": "DiabetesRiskRandomForestPipeline",
+  "framework": "scikit-learn",
+  "features": [
+    "Pregnancies",
+    "Glucose",
+    "BloodPressure",
+    "SkinThickness",
+    "Insulin",
+    "BMI",
+    "DiabetesPedigreeFunction",
+    "Age"
+  ],
+  "trained_at_utc": "2026-04-08T19:23:06.971517+00:00",
+  "model_path": "C:\\Users\\pokal\\OneDrive\\Desktop\\MLOPS PROJECT\\smart-healthcare-app\\models\\model.pkl",
+  "onnx_path": "C:\\Users\\pokal\\OneDrive\\Desktop\\MLOPS PROJECT\\smart-healthcare-app\\models\\model.onnx",
+  "train_rows": 800,
+  "test_rows": 200
+}
